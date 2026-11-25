@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        main{
+            width: 100%;
+            height: 100vh;
+        }
+        .cal-box{
+            margin: 100px auto;
+            background-color: pink;
+            width: 400px;
+            height: 500px;
+            border-radius: 20px;
+            padding: 30px;
+        }
+        .form{
+            width: 100%;
+            height: 100%;
+            background-color: white;
+            border-radius: 20px;
+            padding: 20px;
+        }
+        .result{
+            height: 100px;
+            background-color: red;
+        }
+        .btns{
+            display:flex;
+            flex-wrap: wrap;
+            gap:10px;
+        }
+        .btn{
+            width: 67.5px;
+            height: 50px;
+            background-color: pink;
+            border-radius: 7px;
+            border: none;
+            font-weight: bold;
+            color:brown;
+            font-size: 20px;
+        }
+        .btn-red{
+            color: rgb(211, 3, 107);
+        }
+        .result input{
+            width: 100%;
+            font-size: 35px;
+            font-weight: bold;
+            padding: 10px;
+            height: 100%;
+            text-align: right;
+            border: none;
+        }
+        input:focus{
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="cal-box">
+            <div class="form">
+                <div class="result">
+                    <input type="number" placeholder="0" id="" readonly>
+                </div>
+                <div class="btns">
+                    <button class="btn btn-red">AC</button>
+                    <button class="btn btn-red">DEL</button>
+                    <button class="btn btn-red">%</button>
+                    <button class="btn btn-red">/</button>
+                    <button class="btn">7</button>
+                    <button class="btn">8</button>
+                    <button class="btn">9</button>
+                    <button class="btn btn-red">*</button>
+                    <button class="btn">4</button>
+                    <button class="btn">5</button>
+                    <button class="btn">6</button>
+                    <button class="btn btn-red">-</button>
+                    <button class="btn">1</button>
+                    <button class="btn">2</button>
+                    <button class="btn">3</button>
+                    <button class="btn btn-red">+</button>
+                    <button class="btn">0</button>
+                    <button class="btn">00</button>
+                    <button class="btn">.</button>
+                    <button class="btn btn-red">=</button>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

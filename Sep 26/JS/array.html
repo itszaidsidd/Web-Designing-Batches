@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a=["Apple","Banana","Mango"];
+        console.log(a)
+        console.log(a[1])
+        let std= new Array(101,"Ayan",54.4)
+        console.log(std[1])
+        std[1]='Afreen'
+        console.log(std[1])
+        console.log(std)
+        a.push("Kiwi")
+        console.log(a)
+        console.log(a.pop())
+        console.log(a)
+        a.unshift("Pine Apple")
+        console.log(a)
+        a.shift()
+        console.log(a)
+        let b=[2,3,4,6,3,4,6,7,4,6]
+        console.log(b)
+        console.log(b.slice(5))
+        console.log(b.slice(3,7))
+        console.log(b.slice(3,9))
+
+        // for(let i=0;i<10;i++){
+            // console.log(b[i])
+        //     document.write(b[i]+"<br>")
+        // }
+        // document.write(b)
+        a.push("Pine Apple")
+        a.push("Wood Apple")
+        a.map((v,i)=>{
+            document.write(i+" "+v+"<br>")
+        })
+        // a.map(function abc(v){
+        //     document.write(v+"<br>")
+        // })
+
+     
+    </script>
+</body>
+</html>
