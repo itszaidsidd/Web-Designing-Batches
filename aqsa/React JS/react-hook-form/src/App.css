@@ -6,3 +6,8 @@ form{
   align-items: center;
   gap:20px;
 }
+.err{
+  color:red;
+  font-size: 14px;
+  margin: -20px;
+}
