@@ -9,7 +9,7 @@ import { useEffect, useState } from 'react'
 function App() {
 const [count, setCount]= useState(0)
 useEffect(()=>{
-  alert("progran render every time")
+  alert("progran render every time") 
 })
 useEffect(()=>{ 
    alert("program has renderd")

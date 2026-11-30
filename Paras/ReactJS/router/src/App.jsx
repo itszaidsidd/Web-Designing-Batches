@@ -22,10 +22,7 @@ function App() {
         <About />
         </>
     },
-    {
-      path:"/login",
-      element:<> <Navbar/> <Login/></>
-    },
+    { path:"/login",element:<> <Navbar/> <Login/></>},
     {
       path:"/contact-us",
       element:<> <Navbar/> <Contact/></>

@@ -26,7 +26,7 @@ function App() {
         </button>
       </form>
     </>
-  )
+  ) 
 }
 
 export default App
