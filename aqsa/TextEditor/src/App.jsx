@@ -54,7 +54,7 @@ function App() {
           <button onClick={hanldeCapitalize}>Capitalize</button>
           <button onClick={()=>setText("")}>Clear Text</button>
         </div>
-        <textarea className={`${aqsa} ${lubna} ${bold} ${italic}`} placeholder='Enter text here' value={text} onChange={()=>setText(event.target.value)}></textarea>
+        <textarea className={`${aqsa} ${lubna} ${bold} ${italic}`} placeholder='Enter text here..' value={text} onChange={()=>setText(event.target.value)}></textarea>
       </main>
     </>
   )

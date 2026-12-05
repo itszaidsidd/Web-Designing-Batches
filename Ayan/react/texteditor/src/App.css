@@ -1,0 +1,24 @@
+main{
+  width: 100%;
+  background-color: aquamarine;
+}
+textarea{
+  height: 400px;
+  width: 100%;
+  margin-top: 30px;
+  font-size: 30px;
+  padding: 10px;
+  background-color: rgb(178, 237, 237);
+
+}
+.btn{
+  background-color: navy;
+  border-radius: 5px;
+  padding: 10px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+}
+buttons{
+  gap: 20px;
+}
