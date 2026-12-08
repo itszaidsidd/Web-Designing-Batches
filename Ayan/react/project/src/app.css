@@ -1,0 +1,77 @@
+.nav{
+  display: flex;
+  background-color: navy;
+  width: 100%;
+}
+.nav ul{
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  justify-content: right;
+}
+.nav ul li a{
+  color: white;
+  text-decoration: none;
+  font-size: 1.5rem;
+}
+.login{
+  background-color: aquamarine;
+  height: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.loginbox{
+  background-color: aliceblue;
+  border: 5px solid black;
+  width: 25%;
+  height: 400px;
+}
+.loginbox input,h2{
+  margin-left: 80px;
+  width: 220px;
+  height: 20px;
+}
+.loginbox h1{
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+}
+button{
+  background-color: navy;
+  padding: 10px;
+  font: 20px;
+  color: white;
+  margin-left: 160px;
+  margin-top: 20px;
+ 
+}
+.signup{
+  background-color: aliceblue;
+  border: 5px solid black;
+  width: 25%;
+  height: 500px;
+}
+.signup button{
+  background-color: navy;
+  padding: 10px;
+  font: 20px;
+  color: white;
+  margin-left: 160px;
+  margin-top: 20px;
+}
+.signup input,h2{
+  margin-left: 80px;
+  width: 220px;
+  height: 20px;
+}
+.signup h1{
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+}
+.signupbox{
+  display: flex;
+  justify-content: center;
+  margin-top: 150px;
+}
