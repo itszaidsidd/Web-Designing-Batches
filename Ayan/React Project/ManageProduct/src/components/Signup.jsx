@@ -2,13 +2,12 @@ import React from 'react'
 import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 
-const Signup = () => {
-    const [user,setUser]=useState([])
+const Signup = ({user,setUser}) => {
+    // const [user,setUser]=useState([])
     const {register, handleSubmit, reset,formState: { errors }, } = useForm()
 
     const onSubmit=(data)=>{
         setUser([...user,data])
-        localStorage.setItem("users", JSON.stringify(user))
         console.log(user)
         reset()
         // reset({name:"",email:"zaid@gmail.com"})
