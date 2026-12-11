@@ -1,0 +1,21 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+nav{
+    background-color: navy;
+    color:white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 7px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap:40px;
+    font-weight: bold;
+    /* font-size: 1.2rem; */
+}

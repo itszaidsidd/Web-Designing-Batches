@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .counter{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-size: 4rem;
+        }
+        button{
+            font-size: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="counter">
+        <div id="value">0</div>
+        <button onclick="counter()">Click me</button>
+    </div>
+    <script>
+        function counter(){
+            let v=document.getElementById('value')
+            v.innerText=parseInt(v.innerText)+1
+        }
+    </script>
+</body>
+</html>

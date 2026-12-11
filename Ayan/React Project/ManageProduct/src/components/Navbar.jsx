@@ -28,7 +28,7 @@ const Navbar = ({name}) => {
 
         }
       </div>
-    </nav>
+    </nav> 
   )
 }
 

@@ -7,18 +7,20 @@ const Signup = ({user,setUser}) => {
     const {register, handleSubmit, reset,formState: { errors }, } = useForm()
 
     const onSubmit=(data)=>{
+        // setUser([...user,data])
         setUser([...user,data])
         console.log(user)
         reset()
         // reset({name:"",email:"zaid@gmail.com"})
     }
 
+
   return (
     <div>
         <div className="form">
             <h1>Register</h1>
             <form onSubmit={handleSubmit(onSubmit)}>
-                <input type="text" {...register("name")} placeholder='Enter full name'  />
+                <input type="text"  {...register("name")} placeholder='Enter full name'  />
                 <input type="email" {...register("email")} placeholder='Enter email id'  />
                 <input type="text" {...register("password")} placeholder='Enter Password'  />
                 <button>Submit</button>
