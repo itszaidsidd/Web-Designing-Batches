@@ -4,7 +4,12 @@ import './App.css'
 function App() {
   // let a=10
   const [count,setCount]=useState(0)
+  const [text,setText]=useState('kuch bhi')
+  const [text2,setText2]=useState("")
 
+  const handleChange=()=>{
+    setText(event.target.value)
+  }
 
   // const counter=()=>{
   //   // a=a+1
@@ -25,6 +30,8 @@ function App() {
           }
           }}>Decrement</button>
         </div>
+        <input type="text" value={text} onChange={handleChange} />
+        <input type="text" value={text2} onChange={()=>setText2(event.target.value)} />
       </div>
     </>
   )

@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f0f4f8; /* Soft background color */
+}
+
+/* Navbar Styling */
+.nav {
+  background-color: navy;
+  width: 100%;
+  padding: 15px 20px;
+  color: white;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+
+/* Form Container */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 60px); /* Screen ke center mein lane ke liye */
+  padding: 20px;
+}
+
+.box {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 380px;
+  padding: 35px 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1); /* Modern shadow */
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px; /* Elements ke beech barabar space */
+}
+
+.box h1 {
+  text-align: center;
+  color: #1a202c;
+  font-size: 26px;
+  margin-bottom: 5px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.input-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #4a5568;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid #cbd5e0;
+  border-radius: 6px;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+/* Input par click karne par highlight */
+input:focus {
+  border-color: navy;
+}
+
+/* Submit Button */
+.submit-btn {
+  margin-top: 10px;
+  padding: 12px;
+  background-color: navy;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-btn:hover {
+  background-color: #00005c;
+}

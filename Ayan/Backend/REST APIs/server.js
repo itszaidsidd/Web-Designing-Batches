@@ -13,7 +13,7 @@ app.get('/', () => {
 app.get('/student', (req, res) => {
     res.json([...student.values()])
 })
-
+ 
 app.get('/student/id', (req, res) => {
     const id = req.params.id;
     if (student.get(id)) {
@@ -23,8 +23,6 @@ app.get('/student/id', (req, res) => {
         res.send('Data not found')
     }
 })
-
-
 app.post('/student', (req, res) => {
     const s = req.body;
     student.set(s.id, s)
@@ -42,6 +40,16 @@ app.put('/student/:id', (req, res) => {
     }
 })
 
+app.delete('/student:id',(req,res)=>{
+ const id=req.params.id;
+ if(student.get(id)){
+    student.delete(id)
+    res.send("Deleted")
+ }
+ else{
+    res.send(`Data dose not exist for id: ${id}`)
+ }
+})
 
 app.listen(3000, () => {
     console.log('server is running')
