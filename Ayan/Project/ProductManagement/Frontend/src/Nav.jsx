@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 const Nav = () => {
   return (
@@ -6,9 +7,9 @@ const Nav = () => {
         <div className="nav">
 
       <ul>
-        <li>Home</li>
-        <li>About</li>
-        <li>Login</li>
+        <Link to="/">Home</Link>
+        <Link to="/signup">Signup</Link>
+        <Link to="/login">Login</Link>
       </ul>
         </div>
     </div>

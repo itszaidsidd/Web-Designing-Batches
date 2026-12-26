@@ -38,7 +38,7 @@ body {
 
 .box {
   background-color: #ffffff;
-  width: 100%;
+  width: 80%;
   max-width: 380px;
   padding: 35px 30px;
   border-radius: 12px;
@@ -101,4 +101,19 @@ input:focus {
 
 .submit-btn:hover {
   background-color: #00005c;
+}
+.loginbox{
+  width: 400px;
+  border: 3px solid black;
+  margin: 150px auto;
+  padding: 20px;
+  box-shadow: 5px 2px 5px black;
+}
+.loginbox button{
+  width: 80px;
+  padding: 7px;
+  background-color: navy;
+  color: white;
+  font-size: 20px;
+  margin-top: 10px;
 }
