@@ -26,6 +26,13 @@ body {
   align-items: center;
   font-size: 18px;
 }
+.nav a{
+  color:white;
+  text-decoration: none;
+}
+.nav a:hover{
+  color:cyan;
+}
 
 /* Form Container */
 .container {
