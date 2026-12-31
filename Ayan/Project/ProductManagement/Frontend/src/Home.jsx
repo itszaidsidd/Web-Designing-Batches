@@ -3,7 +3,19 @@ import React from 'react'
 const Home = () => {
   return (
     <div>
-      <h1>hi Home </h1>
+      <div className="home_main">
+        <nav>
+          <div className="logo">
+
+          </div>
+
+          <ul>
+          <li>Add </li>
+          <li>Remove</li>
+
+          </ul>
+        </nav>
+      </div>
     </div>
   )
 }

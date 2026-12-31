@@ -14,5 +14,13 @@
       "email": "itszaidsidd@gmail.com",
       "password": "abc"
     }
+  ],
+  [
+    "ayan@gmail.com",
+    {
+      "name": "Ayan Farukh",
+      "email": "ayan@gmail.com",
+      "password": "123"
+    }
   ]
 ]
