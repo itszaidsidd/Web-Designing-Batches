@@ -10,8 +10,8 @@ const Home = () => {
           </div>
 
           <ul>
-          <li>Add </li>
-          <li>Remove</li>
+          <Link to="add.jsx">Add </Link>
+          <Link to="remov.jsx">Remove</Link>
 
           </ul>
         </nav>

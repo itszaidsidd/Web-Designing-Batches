@@ -2,6 +2,7 @@ import express from 'express'
 import fs from 'fs'
 import cors from 'cors'
 import {User} from './User.js'
+import { Product } from './Product.js'
 
 const app=express()
 app.use(cors())
@@ -49,6 +50,14 @@ app.post('/login',(req,res)=>{
         // res.send('Invalid username or password')
         res.json({'error':'Invalid username or password'})
     }
+})
+
+// Product add krne wali API
+app.post('/add-product',(req,res)=>{
+    const data=req.body;
+    const product=new Product(data.productid,data.productname,data.price,data.qty)
+    res.send(product)
+
 })
 
 

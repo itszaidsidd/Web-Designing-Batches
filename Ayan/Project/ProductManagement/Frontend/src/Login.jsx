@@ -22,7 +22,7 @@ const Login = () => {
       localStorage.setItem('user',JSON.stringify(result))
       alert('login')
       console.log(result)
-      navigate('/')
+      navigate('/list-product')
     }else{
       alert(result.error)
     }

@@ -139,3 +139,21 @@ input:focus {
 .home_main nav ul li{
  color: yellow;
 }
+.main-add{
+  margin: 100px auto;
+  width: 600px;
+  /* height: 500px; */
+  border: 5px solid gray;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #dfe2e6;
+}
+.add-btn{
+  background-color: navy;
+  padding: 5px;
+  color: white;
+  border-radius: 7px;
+  font-size: 20px;
+  font-weight: bold;
+}
+

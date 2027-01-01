@@ -14,17 +14,19 @@ const Nav = () => {
         <div className="nav">
 
       <ul>
-        <Link to="/">Home</Link>
         {
           
           !user?
           <>
+          <Link to="/">Home</Link>
         <Link to="/signup">Signup</Link>
         <Link to="/login">Login</Link>
         <Link to="/about"> About </Link>
           </>
           :
           <>
+          <Link to="/add-product">Add Product</Link>
+          <Link to="/list-product">List Product</Link>
         <Link to="/login" onClick={handleLogout}>Logout</Link>
         <h4>{JSON.parse(user).name}</h4>
           </>
